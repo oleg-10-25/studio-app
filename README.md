@@ -1,39 +1,42 @@
-# mikoverr's studio — сайт студии коммерческой IT-разработки
+# mikoverr's studio — КР №1 и КР №2 (Bootstrap 5, Google Dark Theme)
 
-## Описание
+## Тема контрольной работы №2
+«CSS-фреймворки: разработка интерфейса на Bootstrap или альтернативном CSS-фреймворке»[cite: 8, 9, 10, 11].
 
-**mikoverr's studio** — учебный многостраничный сайт студии разработки коммерческих IT-проектов из разных сфер (веб-платформы, мобильные приложения, CRM/ERP, автоматизация бизнеса). Проект выполнен на чистом семантическом HTML5 и CSS3 с использованием переменных `:root`, Flexbox/Grid, БЭМ-инования, позиционирования и базового JavaScript для модального окна `<dialog>` и навигации в рамках КР №1 (практики 1–8)[cite: 1, 2, 3, 4, 5, 6, 7, 8, 29].
-
-## Структура проекта
-
-```text
-mikoverr-studio/
-├── index.html       # Главная страница: hero-блок, преимущества, популярные решения, CTA
-├── catalog.html     # Каталог IT-решений: фильтры, сортировка, сетка карточек, пагинация
-├── product.html     # Детальная страница решения/кейса, модальное окно <dialog>, таблица пакетов
-├── order.html       # Форма брифа / заявки и блок гарантий студии
-├── contacts.html    # Контакты студии, схема проезда и форма обратной связи
-├── css/
-│   └── style.css    # Переменные :root, сброс стилей, БЭМ, Flex/Grid, состояния, позиционирование
-├── js/
-│   └── main.js      # Управление модальным окном <dialog> и возврат наверх
-├── images/          # Изображения и векторная графика проекта
-├── .gitignore       # Исключаемые из Git файлы и директории
-└── README.md        # Документация проекта
-```
+## Описание проекта
+Сайт студии разработки коммерческих IT-проектов из разных сфер (**mikoverr's studio**), развиваемый в едином репозитории. На этапе практик 9–11 интерфейс переведён на сетку и компоненты Bootstrap 5 (CDN) с кастомной тёмной темой в духе Google (`css/custom.css`)[cite: 9, 10, 11].
 
 ## Используемые технологии
+- HTML5;
+- Bootstrap 5.3.8 (CDN: CSS + JS Bundle);
+- CSS3 (`css/custom.css`, тёмная тема в стиле Google);
+- Git и GitHub[cite: 9, 10, 11].
 
-- HTML5 (семантическая разметка, <dialog>, <table>, <form>)   
-- CSS3 (переменные :root и var(), Flexbox, CSS Grid, БЭМ, позиционирование, :hover / :focus-visible / :disabled)  
-- JavaScript (js/main.js с подключением через defer)   
-- Git и GitHub   
+## Реализованные элементы и компоненты Bootstrap
+- Сетка: `container`, `row`, `col-12`, `col-md-*`, `col-lg-*`, `g-*` и utility-классы[cite: 9, 10, 11];
+- Навигация: `navbar` (`navbar-expand-lg`, `navbar-toggler`, `dropdown`)[cite: 10];
+- Карточки, метки, кнопки и таблицы: `card`, `badge`, `btn`, `breadcrumb`, `table-responsive`[cite: 10];
+- Форма и сообщения: `form-control`, `form-select`, `input-group`, `form-check`, `alert`[cite: 10];
+- Интерактивные компоненты: `modal` и `accordion`[cite: 10].
 
-## Ссылка на опубликованный проект
-
-GitHub Pages: https://username.github.io/mikoverr-studio/   
+## Структура проекта
+```text
+studio-app/
+├── index.html
+├── catalog.html
+├── product.html
+├── order.html
+├── contacts.html
+├── css/
+│   ├── style.css
+│   └── custom.css
+├── js/
+│   └── main.js
+├── images/
+├── .gitignore
+└── README.md
+```
 
 ## Автор
-
 ФИО: Mikhailov Oleg
 Группа: EFBO-10-25

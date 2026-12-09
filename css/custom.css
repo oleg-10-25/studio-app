@@ -1,0 +1,143 @@
+/* ==========================================================================
+   Тёмная тема в стиле Google (Material Dark) для mikoverr's studio (КР №2)
+   ========================================================================== */
+:root,
+[data-bs-theme="dark"] {
+    --google-bg: #131314;
+    --google-surface: #1e1f20;
+    --google-surface-high: #282a2c;
+    --google-border: #3c4043;
+    --google-text: #e3e3e3;
+    --google-text-muted: #c4c7c5;
+    --google-blue: #8ab4f8;
+    --google-blue-hover: #aecbfa;
+    --google-blue-text: #062e6f;
+
+    --bs-body-bg: var(--google-bg);
+    --bs-body-color: var(--google-text);
+    --bs-secondary-color: var(--google-text-muted);
+    --bs-border-color: var(--google-border);
+    --bs-primary: #8ab4f8;
+    --bs-primary-rgb: 138, 180, 248;
+    --bs-link-color: #8ab4f8;
+    --bs-link-hover-color: #aecbfa;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--google-bg);
+    color: var(--google-text);
+    font-family: 'Google Sans', 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+main {
+    flex: 1;
+}
+
+/* Поверхности в духе Google Dark */
+.google-header {
+    background: linear-gradient(135deg, #1a1c1e 0%, #202124 100%);
+    border-bottom: 1px solid var(--google-border);
+}
+
+.google-navbar {
+    background-color: var(--google-surface) !important;
+    border-bottom: 1px solid var(--google-border);
+}
+
+.google-surface {
+    background-color: var(--google-surface);
+    border: 1px solid var(--google-border);
+}
+
+.google-surface-high {
+    background-color: var(--google-surface-high);
+    border: 1px solid var(--google-border);
+}
+
+.card {
+    background-color: var(--google-surface);
+    border-color: var(--google-border);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+    border-color: var(--google-blue);
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background-color: var(--google-blue);
+    border-color: var(--google-blue);
+    color: var(--google-blue-text);
+    font-weight: 600;
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+    background-color: var(--google-blue-hover);
+    border-color: var(--google-blue-hover);
+    color: var(--google-blue-text);
+}
+
+.btn-outline-primary {
+    color: var(--google-blue);
+    border-color: var(--google-blue);
+}
+
+.btn-outline-primary:hover {
+    background-color: rgba(138, 180, 248, 0.14);
+    border-color: var(--google-blue-hover);
+    color: var(--google-blue-hover);
+}
+
+.form-control,
+.form-select,
+.input-group-text {
+    background-color: var(--google-bg);
+    border-color: var(--google-border);
+    color: var(--google-text);
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: var(--google-bg);
+    border-color: var(--google-blue);
+    color: var(--google-text);
+    box-shadow: 0 0 0 0.2rem rgba(138, 180, 248, 0.25);
+}
+
+.modal-content {
+    background-color: var(--google-surface);
+    border: 1px solid var(--google-border);
+}
+
+.accordion-item {
+    background-color: var(--google-surface);
+    border-color: var(--google-border);
+}
+
+.accordion-button {
+    background-color: var(--google-surface);
+    color: var(--google-text);
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: var(--google-surface-high);
+    color: var(--google-blue);
+}
+
+.placeholder-box {
+    min-height: 240px;
+}
+
+.placeholder-image {
+    min-height: 320px;
+}
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
